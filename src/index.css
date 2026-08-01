@@ -1,0 +1,26 @@
+.bg-light-yellow {
+  background-color: #fff3cd !important; /* Amarillo Bootstrap (alert-warning) */
+}
+.table-bg-yellow {
+  background-color: #fff3cd !important;
+}
+
+.navbar-verde-claro {
+  background-color: #0ce91b89 !important; /* verde claro */
+  color: #000;
+}
+
+.navbar-verde-claro .navbar-brand,
+.navbar-verde-claro .nav-link {
+  color: #000 !important; /* texto negro para contraste */
+}
+
+.navbar-verde-claro .nav-link:hover {
+  text-decoration: underline;
+}
+
+.fondo-beige {
+  background-color: #dcf5f2; /* beige clásico */
+  padding: 2rem;
+  border-radius: 8px;
+}
